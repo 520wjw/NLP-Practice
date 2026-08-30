@@ -1,0 +1,21 @@
+# ===== 深度学习框架 =====
+# 推荐安装带 CUDA 的 PyTorch，例如：
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.1
+torchinfo
+
+# ===== 数据处理 =====
+numpy
+pandas
+scikit-learn
+datasets          # review_analyze_bert 使用（HF Datasets）
+
+# ===== 文本处理 =====
+jieba             # 中文分词（智能输入法 / review_analyze_gru / review_analyze_lstm）
+nltk              # 机器翻译项目 BLEU 评估
+
+# ===== 预训练模型 =====
+transformers      # review_analyze_bert 使用（BERT）
+
+# ===== 其他 =====
+tqdm
